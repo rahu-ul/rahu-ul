@@ -1,105 +1,244 @@
-<h1 align="center">Hi, I'm Rahul Sharma 👋</h1>
-<h3 align="center">Backend-leaning Full Stack Developer | Systems Programming | AI-Assisted Engineering</h3>
+
+<h1 align="center">Rahul Sharma</h1>
+
+<h3 align="center">
+Software Engineer | Backend Systems | Full-Stack Development | AI Applications
+</h3>
 
 <p align="center">
-  <a href="[https://www.linkedin.com/in/rahu-ul/]"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="[https://github.com/rahu-ul]"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="[https://leetcode.com/u/rahulsharmaglb/]"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-  <a href="mailto:rahul.sharma2023@glbajajgroup.org"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  Building high-performance systems, scalable backend applications, and intelligent software.
+</p>
+
+<p align="center">
+  <a href="https://3d-portfolio-zeta-roan.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/rahu-ul/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/rahulsharmaglb/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+  <a href="mailto:rahulsharmajan20@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
-### About Me
+## About Me
 
-I'm a Computer Science undergrad (AI & Data Science) at GL Bajaj Group of Institutions, graduating 2027. I build production-style systems rather than tutorial clones — from a real-time e-commerce marketplace to a Redis-equivalent in-memory data store written from scratch in Java. I've solved 500+ problems on LeetCode and contribute to open source through GirlScript Summer of Code (GSSoC).
+I'm a software engineering undergraduate specializing in Artificial Intelligence and Data Science, graduating in 2027.
 
-- 🔭 Currently building: `[FILL IN — your current project]`
-- 🌱 Currently exploring: Cloud architectures and agentic AI workflows
-- 💬 Ask me about: MERN stack, Java systems programming, REST API design, DSA
-- 🛠️ AI-assisted dev tools I use: Cursor, Claude Code, GitHub Copilot
-- 📫 Reach me: rahul.sharma2023@glbajajgroup.org
+My interests lie at the intersection of backend engineering, systems programming, performance optimization, and AI-powered applications.
 
----
+I enjoy understanding how software works internally — from TCP communication and concurrent request processing to caching engines, persistence mechanisms, and retrieval-augmented generation.
 
-### Tech Stack
-
-**Languages**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Frontend**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-**Databases & Caching**
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-**Cloud & DevOps**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+- Built a Redis-inspired, multithreaded key-value store from scratch in Java.
+- Integrated my custom caching engine into a full-stack video streaming platform.
+- Developed AI-powered applications using RAG, vector databases, and semantic search.
+- Solved 600+ Data Structures and Algorithms problems.
+- Open-source contributor at GirlScript Summer of Code 2025.
+- Open to Software Engineering, Backend, Full-Stack, and AI Engineering opportunities.
 
 ---
 
+## Engineering Highlights
 
+<div align="center">
 
-### Featured Projects
+| **57,956** | **1.74 ms** | **90.6%** | **600+** |
+|:---:|:---:|:---:|:---:|
+| Operations/sec | P99 Latency | Query Latency Reduction | DSA Problems |
 
-#### 🛍️ [Shopora — Scalable E-Commerce Architecture](https://github.com/rahu-ul/Shopora) · [Live Demo](shopora-zeta.vercel.app)
-Marketplace platform with Role-Based Access Control and secure session management. Real-time order sync via Socket.io drives instant status updates and live notifications, on top of a modular MVC REST API optimized for low-latency data flow.
-**Stack:** MERN, Socket.io, Express Middleware, MongoDB Atlas
+</div>
 
-#### ⚡ [RapidKV — High-Performance In-Memory Data Store](https://github.com/rahu-ul/RapidKV)
-A Redis-equivalent data store built from scratch in Java. Implements HashMap and Skip List mechanics for low-latency indexing, AOF (Append-Only File) persistence with command normalization and replay-based recovery, a multi-client server over Java Socket Programming, and a custom TTL expiration engine.
-**Stack:** Java, Socket Programming, Multi-threading, System Design
-
-#### 🎬 [PlayHub — Video Streaming & Content Ecosystem](https://github.com/rahu-ul/PlayHub) · [Live Demo](play-hub-six.vercel.app/)
-Video engine supporting asynchronous uploads and playlists under high-concurrency delivery. Includes a Creator Analytics Dashboard built on MongoDB aggregation pipelines, AI-driven search that cut redundant server requests by 40%, and secure sessions via JWT + HTTP-only cookies.
-**Stack:** React, Node.js, MongoDB, Cloudinary SDK, JWT, Redux Toolkit, AWS
+<sub>Performance metrics are based on RapidKV benchmarks and its integration with PlayHub.</sub>
 
 ---
 
-### Open Source
+## Featured Projects
 
-**GirlScript Summer of Code (GSSoC)** — Aug 2025 – Oct 2025
-Contributed to REST API optimization and server-side bottleneck fixes, refactored legacy code to modern ES6+, and collaborated with maintainers through code review on UI modularity and security practices.
+### 01 — RapidKV
+**High-Performance In-Memory Key-Value Store**
+
+[Source Code](https://github.com/rahu-ul/RapidKV)
+
+A Redis-inspired storage engine built from scratch in Java, focusing on concurrency, memory management, persistence, and low-latency operations.
+
+**Engineering Highlights**
+
+- Multithreaded TCP server supporting concurrent client connections.
+- Custom data structures and command execution engine.
+- TTL-based key expiration and LRU eviction.
+- Append-Only File (AOF) persistence with crash recovery.
+- Graceful shutdown and data recovery mechanisms.
+- Benchmarked using 50,000 operations across 25 concurrent clients.
+
+| Benchmark | Result |
+|:---|---:|
+| Throughput | 57,956 ops/sec |
+| P99 Latency | 1.74 ms |
+| Concurrent Clients | 25 |
+| Benchmark Operations | 50,000 |
+
+**Technologies:** Java · TCP Sockets · Multithreading · Data Structures · Caching · Persistence
 
 ---
 
-### Achievements
+### 02 — Shopora
+**Full-Stack E-Commerce Platform with AI Features**
 
-- ✅ 500+ problems solved on LeetCode
-- 🏅 Smart India Hackathon (SIH) 2025 — Waitlist Rank 6th, 360° virtual tour platform
-- 🏅 QubitX 2025 — Hackathon Finalist
+[Source Code](https://github.com/rahu-ul/Shopora) · [Live Application](https://shopora-zeta.vercel.app/)
+
+A full-stack commerce platform combining traditional e-commerce workflows with AI-powered product discovery and shopping assistance.
+
+**Engineering Highlights**
+
+- Secure authentication using JWT, Bcrypt, and role-based access control.
+- REST APIs, product management, admin dashboard, and Stripe checkout.
+- Real-time order tracking through Socket.IO.
+- RAG-powered shopping assistant using FastAPI, ChromaDB, and Gemini.
+- Semantic product search and content-based recommendations.
+- AI-powered review summarization and product comparison.
+- Deployed using Vercel, Render, and MongoDB Atlas.
+
+**Technologies:** React · Redux Toolkit · Node.js · Express.js · MongoDB · FastAPI · ChromaDB · Gemini · Stripe · Socket.IO
 
 ---
 
-### Education
+### 03 — PlayHub
+**Video Streaming Platform with Custom Caching**
 
-**B.Tech, Computer Science (AI & Data Science)** — GL Bajaj Group of Institutions, Mathura (AKTU)
-2023 – 2027 · CGPA: 7.1
+[Source Code](https://github.com/rahu-ul/PlayHub) · [Live Application](https://play-hub-six.vercel.app/)
+
+A full-stack video streaming application featuring a custom caching layer and AI-powered content discovery.
+
+**Engineering Highlights**
+
+- React and Redux frontend with RESTful backend services.
+- Cloudinary-based media handling and user authentication.
+- Integrated RapidKV over TCP using the Cache-Aside pattern.
+- Reduced measured query latency from 244.71 ms to 23 ms.
+- Gemini-powered semantic search across video metadata.
+- API testing using Postman and deployment on AWS EC2.
+
+| Performance Metric | Result |
+|:---|---:|
+| Without Cache | 244.71 ms |
+| With RapidKV | 23 ms |
+| Latency Reduction | 90.6% |
+| Speedup | 10.6x |
+
+**Technologies:** React · Redux Toolkit · Node.js · MongoDB · RapidKV · Cloudinary · Gemini · AWS EC2
 
 ---
 
-### Connect
+## Technical Expertise
 
-<p align="left">
-<a href="[https://www.linkedin.com/in/rahu-ul/]"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="[https://github.com/rahu-ul]"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="[https://leetcode.com/u/rahulsharmaglb/]"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+| Domain | Technologies & Concepts |
+|:---|:---|
+| **Programming** | Java, JavaScript (ES6+), Python, SQL |
+| **Backend Engineering** | Node.js, Express.js, FastAPI, REST APIs, TCP Sockets, WebSockets |
+| **Systems Programming** | Multithreading, Concurrency, LRU Eviction, TTL, AOF Persistence |
+| **Frontend Engineering** | React.js, Redux Toolkit, Tailwind CSS, HTML5, CSS3 |
+| **Databases & Caching** | MongoDB, MySQL, ChromaDB, Cache-Aside |
+| **AI & Generative AI** | RAG, Embeddings, Semantic Search, Gemini API, Recommendation Systems |
+| **Security** | JWT, RBAC, Bcrypt |
+| **Cloud & Deployment** | AWS EC2, AWS S3, Vercel, Render, MongoDB Atlas, Cloudinary |
+| **Developer Tools** | Git, GitHub, Postman |
+| **CS Fundamentals** | DSA, OOP, Operating Systems, DBMS |
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,py,mysql,html,css"/>
+</p>
+
+### Frameworks & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,redux,nodejs,express,fastapi,mongodb,tailwind"/>
+</p>
+
+### Cloud & Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,git,github,vercel,postman"/>
+</p>
+
+---
+
+## Open Source Contributions
+
+### GirlScript Summer of Code — 2025
+
+**Project:** MannSakha Chatbot
+
+- Successfully contributed 2 merged pull requests.
+- Implemented dark mode with theme toggling.
+- Improved responsive layouts using Flexbox, CSS Grid, and media queries.
+- Collaborated with maintainers through the open-source contribution workflow.
+
+---
+
+## Problem Solving & Achievements
+
+| Achievement | Details |
+|:---|:---|
+| Competitive Programming | 600+ DSA problems solved |
+| Smart India Hackathon 2025 | Waitlist Rank 6 |
+| QubitX Hackathon 2025 | Finalist among 500+ engineering teams |
+| GSSoC 2025 | 2 merged open-source pull requests |
+
+[View My LeetCode Profile](https://leetcode.com/u/rahulsharmaglb/)
+
+---
+
+## Currently Exploring
+
+- Distributed systems and scalable backend architectures.
+- Search engine internals and information retrieval.
+- Advanced caching and database internals.
+- AI-powered applications and agentic workflows.
+- System design and performance engineering.
+
+---
+
+## Education
+
+**Bachelor of Technology — Computer Science**
+
+Specialization: Artificial Intelligence & Data Science
+
+GL Bajaj Group of Institutions, Mathura (AKTU)
+
+2023 – 2027 | CGPA: 7.1/10
+
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rahu-ul&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahu-ul&layout=compact&hide_border=true&theme=transparent"/>
+</p>
+
+---
+
+## Let's Connect
+
+I'm interested in engineering opportunities where I can contribute to meaningful products, solve complex technical problems, and grow as a software engineer.
+
+**Open to internships and graduate software engineering roles — 2027 batch.**
+
+- Portfolio: [View Portfolio](https://3d-portfolio-zeta-roan.vercel.app/)
+- LinkedIn: [Rahul Sharma](https://www.linkedin.com/in/rahu-ul/)
+- Email: [rahulsharmajan20@gmail.com](mailto:rahulsharmajan20@gmail.com)
+- LeetCode: [rahulsharmaglb](https://leetcode.com/u/rahulsharmaglb/)
+
+---
+
+<p align="center">
+  <i>Building software with a focus on correctness, performance, and maintainability.</i>
 </p>
